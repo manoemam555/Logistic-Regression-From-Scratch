@@ -79,7 +79,7 @@ from sklearn.datasets import load_breast_cancer
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/manoemam555/Logistic-Regression-From-Scratch>
 ```
 
 Install dependencies
